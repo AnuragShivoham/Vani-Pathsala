@@ -1,0 +1,6 @@
+{
+  "name": "AI Quiz Video Studio",
+  "description": "Automated current affairs MCQ research, template image rendering, Hindi voice narration, and MP4 quiz video generation studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

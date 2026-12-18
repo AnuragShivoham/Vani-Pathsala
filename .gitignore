@@ -1,0 +1,14 @@
+node_modules/
+build/
+dist/
+coverage/
+data/
+.playwright-cli/
+drizzle/
+.DS_Store
+*.log
+*.mp4
+*.wav
+*.zip
+.env*
+!.env.example
